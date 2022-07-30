@@ -53,3 +53,4 @@ jvcl/bin/*
 # InnoSetup installer
 jvcl/install/ISS/setupbuild/*
 jvcl/install/ISS/Settings.iss
+boss.exe_bkp
